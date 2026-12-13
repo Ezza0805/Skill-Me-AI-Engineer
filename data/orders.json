@@ -1,0 +1,22 @@
+{
+    "A123": {
+        "status": "Shipped",
+        "customer": "John"
+    },
+    "B456": {
+        "status": "Processing",
+        "customer": "Alice"
+    },
+    "C789": {
+        "status": "Delivered",
+        "customer": "Michael"
+    },
+    "D101": {
+        "status": "Cancelled",
+        "customer": "Sarah"
+    },
+    "E202": {
+        "status": "Pending",
+        "customer": "David"
+    }
+}
